@@ -11,7 +11,7 @@ MinecraftServer is a simple, easy-to-use server GUI. Looking through at the wiki
 4. MinecraftServer will automagically install Bungee and all the required/default plugins.
 ![Step 4](http://zoweb.me/products/minecraftserver/wiki/images/step4.PNG)<br/>
 5. Add a few servers through the *Add Server* button, type in it's name, choose a server type, and click OK. <small>(note: the server name must be at least 5 characters long)</small>
-![Step 5](http://zoweb.me/products/minecraftserver/wiki/images/step5.PNG)<br/>
+![Step 5](http://zoweb.me/products/minecraftserver/wiki/images/step5.PNG)![Step 6](http://zoweb.me/products/minecraftserver/wiki/images/step6.PNG)<br/>
 6. Your servers will have appeared on the server list to the left.
-![Step 6](http://zoweb.me/products/minecraftserver/wiki/images/step6.PNG) <br/>
+ <br/>
 7. Select a server and click start when you're ready! And guess what! You're *done*! That is just how quick and easy it is to make a few servers in MinecraftServer.<br/>
